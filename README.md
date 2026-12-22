@@ -30,6 +30,10 @@ I build intelligent software systems at the intersection of machine learning, so
 
 Several projects were developed collaboratively with academic teams. For detailed case studies, including SoaRL and Fabflix, visit my [portfolio](https://vishwanath-durgam-portfolio.starrybag32.chatgpt.site).
 
+## Additional Coursework
+
+- [Algorithms and Data Structures](https://github.com/vishwanathdurgam/algorithms-and-data-structures) — Python implementations of sorting, bin packing, Zip-Zip trees, and graph analysis (UC Irvine CS 165).
+
 ## 🛠️ Technical Skills
 
 | Category | Technologies |
