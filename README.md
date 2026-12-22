@@ -26,7 +26,7 @@ I build intelligent software systems at the intersection of machine learning, so
 | [Information Retrieval Search Engine](https://github.com/vishwanathdurgam/information-retrieval-search-engine) | Inverted indexing, ranked retrieval, CLI and web interface | Python, Flask, NLTK |
 | [Intelligent Bistro](https://github.com/vishwanathdurgam/intelligent-bistro) | Conversational restaurant ordering application | React Native, TypeScript, Node.js |
 | [DietPow!](https://github.com/benboben03/DietPow) | AI-assisted meal planning mobile application | React Native, MongoDB, OpenAI API |
-| [Succulent Savers](https://github.com/vishwanathdurgam/succulentsavers) | Plant-care application | TypeScript |
+| [Succulent Savers](https://github.com/vishwanathdurgam/succulentsavers) | ESP32-based plant-health monitoring and sensor integration | ESP32, C++, BLE, React |
 
 Several projects were developed collaboratively with academic teams. For detailed case studies, including SoaRL and Fabflix, visit my [portfolio](https://vishwanath-durgam-portfolio.starrybag32.chatgpt.site).
 
