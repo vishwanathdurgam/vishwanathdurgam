@@ -22,7 +22,7 @@ I build intelligent software systems at the intersection of machine learning, so
 | [Continual LLM Fine-Tuning](https://github.com/Bhuvana224/S2L-based-Finetuning) | Continual learning and replay-buffer selection to mitigate catastrophic forgetting | Python, Qwen2.5, LoRA, S2L |
 | [sEMG Keystroke Prediction](https://github.com/khanhvu0/emg2qwerty-c247a-final) | Deep learning for decoding muscle signals into keystrokes | PyTorch, CNN, GRU |
 | SoaRL | Autonomous drone navigation using reinforcement learning | PyTorch, PyBullet, PPO |
-| Fabflix | Full-stack movie database platform | Java, MySQL, AWS |
+| [Fabflix](https://github.com/vishwanathdurgam/fabflix-movie-platform) | Full-stack movie database platform | Java, MySQL, AWS |
 | [Information Retrieval Search Engine](https://github.com/vishwanathdurgam/information-retrieval-search-engine) | Inverted indexing, ranked retrieval, CLI and web interface | Python, Flask, NLTK |
 | [Intelligent Bistro](https://github.com/vishwanathdurgam/intelligent-bistro) | Conversational restaurant ordering application | React Native, TypeScript, Node.js |
 | [DietPow!](https://github.com/benboben03/DietPow) | AI-assisted meal planning mobile application | React Native, MongoDB, OpenAI API |
@@ -43,3 +43,4 @@ Several projects were developed collaboratively with academic teams. For detaile
 ## 🔬 Technical Interests
 
 Large language models, deep learning, reinforcement learning, distributed machine learning, backend systems, and data engineering.
+
